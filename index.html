@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>شانگ | Rafarsh</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Vazirmatn',sans-serif;
+}
+
+body{
+  background:#0b1220;
+  color:#fff;
+  line-height:1.8;
+}
+
+.container{
+  padding:20px;
+}
+
+/* HERO */
+.hero{
+  padding:40px 15px;
+  text-align:center;
+}
+
+.hero h1{
+  font-size:1.9rem;
+  font-weight:800;
+}
+
+.hero span{
+  color:#4fd1ff;
+}
+
+.hero p{
+  font-size:0.95rem;
+  margin-top:10px;
+  opacity:0.85;
+}
+
+.buttons{
+  margin-top:25px;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+
+.buttons a{
+  padding:14px;
+  border-radius:14px;
+  background:#121a2f;
+  color:#fff;
+  text-decoration:none;
+  font-size:1rem;
+  border:1px solid rgba(255,255,255,0.08);
+}
+
+/* SECTION */
+.section{
+  margin-top:50px;
+}
+
+.section h2{
+  font-size:1.3rem;
+  margin-bottom:15px;
+  border-right:4px solid #4fd1ff;
+  padding-right:10px;
+}
+
+/* CARD */
+.card{
+  background:#121a2f;
+  border-radius:16px;
+  padding:18px;
+  border:1px solid rgba(255,255,255,0.07);
+}
+
+/* DOWNLOAD */
+.download-btn{
+  display:block;
+  margin-top:15px;
+  text-align:center;
+  padding:15px;
+  border-radius:14px;
+  background:#4fd1ff;
+  color:#000;
+  font-weight:600;
+  text-decoration:none;
+}
+
+/* SKILLS */
+.skills{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10px;
+}
+
+.skill{
+  background:#0e162a;
+  padding:12px;
+  text-align:center;
+  border-radius:12px;
+  font-size:0.9rem;
+}
+
+/* DESKTOP */
+@media(min-width:768px){
+  .container{
+    max-width:1100px;
+    margin:auto;
+  }
+
+  .hero{
+    padding:90px 20px;
+  }
+
+  .hero h1{
+    font-size:3rem;
+  }
+
+  .buttons{
+    flex-direction:row;
+    justify-content:center;
+  }
+
+  .skills{
+    grid-template-columns:repeat(3,1fr);
+  }
+}
+
+footer{
+  margin:60px 0 20px;
+  text-align:center;
+  font-size:0.8rem;
+  opacity:0.6;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<!-- HERO -->
+<section class="hero">
+  <h1>من <span>شانگ</span> هستم</h1>
+  <p>
+    ادمین ارشد شبکه اجتماعی Rafarsh <br>
+    Mid-level Software Developer
+  </p>
+
+  <div class="buttons">
+    <a href="#download">دانلود رفرش</a>
+    <a href="#contact">تماس با من</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section">
+  <h2>درباره من</h2>
+  <div class="card">
+    من شانگ، ادمین ارشد شبکه اجتماعی <b>Rafarsh</b> هستم.
+    در کنار مدیریت، به برنامه‌نویسی و طراحی رابط کاربری
+    برای پروژه‌های موبایل و دسکتاپ مشغولم.
+  </div>
+</section>
+
+<!-- DOWNLOAD -->
+<section class="section" id="download">
+  <h2>دانلود شبکه اجتماعی رفرش</h2>
+  <div class="card">
+    شبکه اجتماعی رفرش با تمرکز بر محتوا، تعامل و تجربه کاربری مدرن.
+    <a class="download-btn"
+       href="https://myket.ir/app/chatgpt_x.com"
+       target="_blank">
+      دانلود رسمی از مایکت
+    </a>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section">
+  <h2>مهارت‌ها</h2>
+  <div class="skills">
+    <div class="skill">HTML / CSS</div>
+    <div class="skill">JavaScript</div>
+    <div class="skill">Python</div>
+    <div class="skill">Telegram Bot</div>
+    <div class="skill">UI Design</div>
+    <div class="skill">Social Admin</div>
+  </div>
+</section>
+
+<footer>
+© 2025 — Shang | Rafarsh
+</footer>
+
+</div>
+</body>
+</html>
